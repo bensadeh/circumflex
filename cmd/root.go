@@ -179,7 +179,7 @@ func getConfig() (*settings.Config, error) {
 	case flagChanged("nerdfonts"):
 		config.EnableNerdFonts = nerdFontFlag
 	case fileConfig.NerdFonts == nil:
-		config.EnableNerdFonts = isGhostty()
+		config.EnableNerdFonts = terminalEmbedsNerdFonts()
 	}
 
 	if flagChanged("show-images-on-open") {
@@ -227,8 +227,13 @@ func parseID(arg string) (int, error) {
 	return id, nil
 }
 
-func isGhostty() bool {
-	return os.Getenv("TERM_PROGRAM") == "ghostty"
+func terminalEmbedsNerdFonts() bool {
+	switch os.Getenv("TERM_PROGRAM") {
+	case "ghostty", "rex":
+		return true
+	default:
+		return false
+	}
 }
 
 func newService() hn.Service {

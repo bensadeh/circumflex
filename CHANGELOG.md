@@ -2,6 +2,10 @@
 
 ## 5.2 (Unreleased)
 
+**Improvements**
+
+- Nerd Fonts are now enabled by default when running inside Rex
+
 ## 5.1
 
 **Improvements**

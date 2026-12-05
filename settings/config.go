@@ -161,7 +161,7 @@ func defaultConfigBody() string {
 #history = true
 
 # Use Nerd Fonts icons (requires a Nerd Font-patched font).
-# Defaults to on in Ghostty, off elsewhere.
+# Defaults to on in Ghostty and Rex, off elsewhere.
 #nerdfonts = true
 
 # Whether article images can be drawn at all: "auto" asks the terminal,

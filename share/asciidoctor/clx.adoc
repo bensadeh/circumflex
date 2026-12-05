@@ -295,7 +295,7 @@ Default: 1.
 
 *-n, --nerdfonts*::
 Enable Nerd Fonts icons as decorators for some elements (requires a Nerd Font-patched font).
-Auto-enabled for Ghostty, which embeds Nerd Fonts.
+Auto-enabled for Ghostty and Rex, which embed Nerd Fonts.
 
 *-d, --no-history*::
 Disable marking stories as read.
