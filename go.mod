@@ -8,7 +8,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.1
 	codeberg.org/readeck/go-readability/v2 v2.1.3
 	github.com/BurntSushi/toml v1.6.0
-	github.com/alecthomas/chroma/v3 v3.0.0-alpha.7
+	github.com/alecthomas/chroma/v3 v3.1.0
 	github.com/charmbracelet/ultraviolet v0.0.0-20261023060817-a45b7c86333f
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/gen2brain/avif v0.6.0
