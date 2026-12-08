@@ -88,7 +88,7 @@ func Code(text, lang string) string {
 		return ""
 	}
 
-	iterated, err := chroma.Coalesce(lexer).Tokenise(nil, text)
+	iterated, err := chroma.Coalesce(lexer).Tokenise(text)
 	if err != nil {
 		return ""
 	}
@@ -306,7 +306,7 @@ func relexContinuations(tokens []chroma.Token) []chroma.Token {
 			}
 		}
 
-		command, err := chroma.Coalesce(bash).Tokenise(nil, strings.Join(lines[:cut], ""))
+		command, err := chroma.Coalesce(bash).Tokenise(strings.Join(lines[:cut], ""))
 		if err != nil {
 			out = append(out, token)
 
